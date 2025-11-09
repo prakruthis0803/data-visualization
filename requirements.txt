@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+geopandas
+shapely
+pyproj
+folium
+streamlit-folium
+scikit-learn
+python-dateutil
+scipy
+tqdm
+geopy
